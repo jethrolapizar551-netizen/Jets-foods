@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grab Food</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="header"><h1>Welcome to Grab Food!</h1></div>
+    <div class="pick"><h2>Main Dish</h2><h2>Sides</h2><h2>Drinks</h2><h2>Desserts</h2></div>
+    <div class="menu1"><h1 id="m1"></h1><h1 id="m2"></h1><h1 id="d1"></h1><h1 id="de1"></h1></div>
+    <div class="menu2"><h1 id="m2"></h1><h1 id="s2"></h1><h1 id="d2"></h1><h1 id="de2"></h1></div>
+    <div class="menu3"><h1 id="m3"></h1><h1 id="s3"></h1><h1 id="d3"></h1><h1 id="de3"></h1></div>
+    <div class="menu4"><h1 id="m4"></h1><h1 id="s4"></h1><h1 id="d4"></h1><h1 id="de4"></h1></div>
+    <div class="fun"><input type="text" placeholder="Order Selection" id="food"><button onclick="Display()">Display</button></div>
+
+    <script>
+        function Display(){
+            let Food = document.getElementById("food").value;
+            const setMenu = (id, text) => {
+                document.getElementById(id).innerText = text;
+                document.getElementById(id).style.color = "yellow";
+            };
+
+            switch(Food){
+                case "Main Dish":
+                    setMenu("m1", "Adobo"); setMenu("m2", "Sinigang");
+                    setMenu("m3", "Lechon"); setMenu("m4", "Kare-Kare");
+                    break;
+                case "Sides":
+                    setMenu("s1", "Rice"); setMenu("s2", "Pancit");
+                    setMenu("s3", "Lumpiang Shanghai"); setMenu("s4", "Ensaladang");
+                    break;
+                case "Drinks":
+                    setMenu("d1", "Coke"); setMenu("d2", "Sprite");
+                    setMenu("d3", "Royal"); setMenu("d4", "Mango Juice");
+                    break;
+                 case "Desserts":
+                    setMenu("de1", "Leche Flan"); setMenu("de2", "Halo-Halo");
+                    setMenu("de3", "Biko"); setMenu("de4", "Ube Halaya");
+                    break;
+            }
+        }
+    </script>
+</body>
+</html>
